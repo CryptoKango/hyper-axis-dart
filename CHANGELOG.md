@@ -1,3 +1,7 @@
+## 0.5.6
+
+- Add the typed perpCategories query backed by Rust Core v0.3.6.
+
 ## 0.5.5 - 2026-11-06
 
 - Add the typed `userFillsByTime` Info query for bounded fill-history pagination.

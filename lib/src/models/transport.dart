@@ -54,6 +54,10 @@ final class HyperAxisInfoQuery {
   factory HyperAxisInfoQuery.perpetualDexes() =>
       HyperAxisInfoQuery._(<String, Object?>{'type': 'perpDexs'});
 
+  /// Categories for perpetuals across DEXes, keyed by the full coin name.
+  factory HyperAxisInfoQuery.perpCategories() =>
+      HyperAxisInfoQuery._(<String, Object?>{'type': 'perpCategories'});
+
   /// Perpetual metadata and aligned live asset contexts.
   factory HyperAxisInfoQuery.metaAndAssetContexts({String? dex}) {
     final value = <String, Object?>{'type': 'metaAndAssetCtxs'};

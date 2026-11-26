@@ -7,7 +7,7 @@ void main() {
       final _FakeBridge bridge = _FakeBridge();
       final HyperAxisClient client = HyperAxisClient.withBridge(bridge);
 
-      expect(client.protocolVersion, '0.3.5');
+      expect(client.protocolVersion, '0.3.6');
       expect(client.normalizeDecimal('001.2300'), '1.23');
 
       final HyperAxisLoggingConfig applied = client.configureLogging(
@@ -306,7 +306,7 @@ void main() {
 }
 
 final class _FakeBridge implements HyperAxisBridge {
-  _FakeBridge({this.protocolVersion = '0.3.5'});
+  _FakeBridge({this.protocolVersion = '0.3.6'});
 
   static const String user = '0x0000000000000000000000000000000000000001';
 
@@ -716,7 +716,7 @@ final class _ThrowingBridge implements HyperAxisBridge {
   }
 
   @override
-  String get protocolVersion => '0.3.5';
+  String get protocolVersion => '0.3.6';
 
   @override
   String accountWebSocketUrl(HyperAxisNetwork network) => _fail();

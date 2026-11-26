@@ -10,6 +10,7 @@
 | `0.5.1` | `v0.3.4` | `30938dc352433320e2e302f3d67e9491adeea958` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Typed Transport（未冻结） | Android/iOS Native Assets，Info/Exchange/WebSocket 传输桥接已验证 |
 | `0.5.2` | `v0.3.4` | `30938dc352433320e2e302f3d67e9491adeea958` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Typed Transport（未冻结） | 新增 orderStatus Info 查询 |
 | `0.5.3` | `v0.3.5` | `68a5d2a24aa3f48b55f649c0094b30956af2acc0` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Trigger Orders（未冻结） | Android/iOS Native Assets，止盈止损与逐仓保证金桥接已验证 |
+| `0.5.6` | `v0.3.6` | `120e0b5941679983cefe5a45639e0f074537e2fc` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Typed Transport | 新增 perpCategories 查询 |
 
 ## 规则
 
@@ -27,3 +28,5 @@
 - v0.3.5 源码归档 SHA256：`53fd5a702c030c71b663bf3bd59dee16a397589e02dd06169fb3b6606306b84d`。
 - v0.1.0 构建端曾应用 `libc 0.2.189` 兼容补丁；v0.3.0 起 Cargo.lock 已原生锁定兼容版本，
   Native Assets hook 不再修改上游锁文件。
+
+- v0.3.6 源码归档 SHA256：`7cd5383f0cb1f5ecca3febf8fedc47efd96cada8392edcc558690fbf06ea163b`。

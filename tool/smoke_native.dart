@@ -22,6 +22,13 @@ Future<void> main() async {
     throw StateError('Rust decimal normalization returned an invalid value.');
   }
 
+  final categories = bridge.buildTypedInfoRequest(
+    network: HyperAxisNetwork.mainnet,
+    query: HyperAxisInfoQuery.perpCategories(),
+  );
+  if (categories.body != '{"type":"perpCategories"}') {
+    throw StateError('Rust returned an unexpected categories request.');
+  }
   final HyperAxisPreparedOrder prepared = bridge.prepareLimitOrder(
     HyperAxisLimitOrderRequest(
       network: HyperAxisNetwork.mainnet,
