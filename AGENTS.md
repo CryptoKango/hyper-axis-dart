@@ -73,3 +73,18 @@ example/                     # 最小集成示例
 - 提交前运行：`dart format --output=none --set-exit-if-changed .`、`dart analyze --fatal-infos`、`dart test`。
 - 修改桥接 API 后必须运行 `./tool/generate_bindings.sh` 和 `./tool/run_native_smoke.sh`。
 - 使用 Conventional Commits；Dart SDK 与 Rust Core 必须维护兼容矩阵和产物 SHA256。
+
+
+## Agent 协作与上下文
+
+- 开始先读 `git status --short` 和本次相关入口；不覆盖已有改动、不因“继续”重新初始化数据库或部署。
+- 跨仓库变更先读目标仓库 AGENTS；按协议生产方 → 绑定/SDK → 消费方核对兼容，不用未发布本地路径掩盖版本不一致。
+- 先用 `rg` 限定目录、符号和输出范围；TokenSave 可用于复杂符号关系检索，但索引结果须回源核对。索引过期或不支持的语言回退 `rg`，不省略安全/资金检查来节省 token。
+- TokenSave 仅索引本仓库代码；`.local/`、`.env*`、keystore、备份和构建产物不得索引或提交。索引配置变更后重新验证排除是否生效。
+- 验证按改动影响选择；文档/技能改动检查链接、结构与命令，不必重跑整套业务测试。代码变更遵守上方完整验证要求；忽略/未执行/旧版本结果不得记为本次通过。
+- 交付包含变更、实测证据、未验证项和下一步。进度与临时 RPC 状态放验收文档，不持续堆入 AGENTS。
+
+## 按需技能
+
+以下技能位于仓库 `.agents/skills/`，只在对应任务读取：
+- [hyperaxis-dart-bridge](.agents/skills/hyperaxis-dart-bridge/SKILL.md)：HyperAxis Dart 移动端桥接。

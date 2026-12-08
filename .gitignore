@@ -33,3 +33,6 @@ example/linux/
 example/macos/
 example/web/
 example/windows/
+
+# 本地代码索引，不进入发布产物
+/.tokensave/

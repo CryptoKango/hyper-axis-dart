@@ -1,0 +1,4 @@
+interface:
+  display_name: "HyperAxis Dart 移动端桥接"
+  short_description: "修改 HyperAxis Dart/Flutter SDK、FFI 绑定、Native Assets 或 Android/iOS"
+  default_prompt: "使用 $hyperaxis-dart-bridge 完成本次任务，给出实际验证结果与未验证项。"
