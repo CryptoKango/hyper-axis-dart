@@ -11,6 +11,7 @@
 | `0.5.2` | `v0.3.4` | `30938dc352433320e2e302f3d67e9491adeea958` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Typed Transport（未冻结） | 新增 orderStatus Info 查询 |
 | `0.5.3` | `v0.3.5` | `68a5d2a24aa3f48b55f649c0094b30956af2acc0` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Trigger Orders（未冻结） | Android/iOS Native Assets，止盈止损与逐仓保证金桥接已验证 |
 | `0.5.6` | `v0.3.6` | `120e0b5941679983cefe5a45639e0f074537e2fc` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Typed Transport | 新增 perpCategories 查询 |
+| `0.5.7` | `v0.3.6` | `120e0b5941679983cefe5a45639e0f074537e2fc` | `2.13.0` | Runtime + Orders + Accounts + Risk + Builder + Typed Transport | Dart 增量盘口订阅，沿用 v0.3.6 ABI |
 
 ## 规则
 

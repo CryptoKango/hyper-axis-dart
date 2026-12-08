@@ -1,3 +1,7 @@
+## 0.5.7
+
+- Support official l2 snapshots and compressed or plain order book diffs.
+
 ## 0.5.6
 
 - Add the typed perpCategories query backed by Rust Core v0.3.6.
